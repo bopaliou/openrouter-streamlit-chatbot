@@ -1,0 +1,29 @@
+# Environnements virtuels
+.venv/
+venv/
+env/
+ENV/
+
+# Fichiers de configuration sensibles
+.env
+
+# Fichiers temporaires Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Fichiers de logs et de sortie
+*.log
+
+# Fichiers générés par Streamlit
+.streamlit/
+
+# Fichiers de dépendances installés
+*.egg-info/
+dist/
+build/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
